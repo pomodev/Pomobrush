@@ -3,16 +3,19 @@
   <channel>
     <title>Pomobrush Updates</title>
     <item>
-      <title>Pomobrush 0.8.8</title>
-      <pubDate>Thu, 26 Nov 2026 22:32:35 GMT</pubDate>
-      <sparkle:version>35</sparkle:version>
-      <sparkle:shortVersionString>0.8.8</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/szymonbruh/Pomobrush/releases/download/v0.8.8/Pomobrush-0.8.8.dmg" type="application/octet-stream" length="5164868" sparkle:edSignature="1RxxcgZBsVWYvifiTCr8YIM3UVcMpg06rsZqmuRWmx70Ybfd8PviFEQ+cCXPTZe56jDiAvSLJYtfCR0Fr8AzAw==" />
+      <title>Pomobrush 0.8.12.1</title>
+      <pubDate>Sat, 05 Dec 2026 17:51:56 GMT</pubDate>
+      <sparkle:version>81</sparkle:version>
+      <sparkle:shortVersionString>0.8.12.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>Pomobrush 0.8.12.1 beta fixes a launch failure in 0.8.12.0 beta caused by macOS rejecting the embedded Sparkle framework. This beta supports Intel and Apple silicon Macs running macOS 14 or later.&lt;br&gt;
+&lt;br&gt;
+If 0.8.12.0 beta cannot open, install this version from the DMG. Drag Pomobrush to Applications and replace the existing app. This beta is signed ad hoc and macOS may require first-launch approval. See Apple’s instructions at https://support.apple.com/102445.</description>
+      <enclosure url="https://github.com/pomodev/Pomobrush/releases/download/v0.8.12.1/Pomobrush-0.8.12.1.dmg" type="application/octet-stream" length="8100554" sparkle:edSignature="KUJFk4jRkhMslZ5Diwk5JS1yGT/W7prfCQTVFnnQzQX9x0m4jF5wqon0kzWNcQDxN/yoGuQPYIDsCa5P33DsBQ==" />
     </item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: MfVjxQa5F72yejqmb/AslRdacVRbE11katHBAvha80w5FguKfwQCPcFcvRyPoev0LBaaKR0TKzY+AKgdZtxhAg==
-length: 767
+edSignature: YUWsmbz9V38FenPdjMa0XlBU6drTuHecFFehBqPNruwmShONi3WDfNoD9nQwbfzmZ7QaLdop11veKUvyegOBBg==
+length: 1289
 -->
