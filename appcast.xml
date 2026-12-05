@@ -3,19 +3,16 @@
   <channel>
     <title>Pomobrush Updates</title>
     <item>
-      <title>Pomobrush 0.8.12.0</title>
-      <pubDate>Sat, 05 Dec 2026 17:24:02 GMT</pubDate>
-      <sparkle:version>80</sparkle:version>
-      <sparkle:shortVersionString>0.8.12.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description>Pomobrush 0.8.12.0 beta adds support for macOS 14 and improves opening images from Finder, clipboard handling, document recovery, and tool settings.&lt;br&gt;
-&lt;br&gt;
-To install, open the disk image and drag Pomobrush to Applications. This beta is signed ad hoc and macOS may require first-launch approval. See Apple’s instructions at https://support.apple.com/102445.</description>
-      <enclosure url="https://github.com/pomodev/Pomobrush/releases/download/v0.8.12.0/Pomobrush-0.8.12.0.dmg" type="application/octet-stream" length="8100525" sparkle:edSignature="PjK3f8TxRlitQ7M4JhTBhvbqDcfKzXJuUvvN/CXCBRrUVT4NIDf3puT7weOAIWLIGM9P6xxAvMpm3OO5kwvXDg==" />
+      <title>Pomobrush 0.8.8</title>
+      <pubDate>Thu, 26 Nov 2026 22:32:35 GMT</pubDate>
+      <sparkle:version>35</sparkle:version>
+      <sparkle:shortVersionString>0.8.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/szymonbruh/Pomobrush/releases/download/v0.8.8/Pomobrush-0.8.8.dmg" type="application/octet-stream" length="5164868" sparkle:edSignature="1RxxcgZBsVWYvifiTCr8YIM3UVcMpg06rsZqmuRWmx70Ybfd8PviFEQ+cCXPTZe56jDiAvSLJYtfCR0Fr8AzAw==" />
     </item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: LhFTDODmGB9M12tIFMdcnxy3uDqBJDhv71PiMhWXyclZOvHQbd3gt1HNaQ+gcTl14noNcrJjQENnxQNBtGDJDw==
-length: 1183
+edSignature: MfVjxQa5F72yejqmb/AslRdacVRbE11katHBAvha80w5FguKfwQCPcFcvRyPoev0LBaaKR0TKzY+AKgdZtxhAg==
+length: 767
 -->
